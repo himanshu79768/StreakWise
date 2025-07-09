@@ -47,6 +47,37 @@
             padding: 20px;
         }
 
+               :root {
+  --footer-bg: #ffffff;         /* Slate-900 */
+  --footer-text: #000000;       /* Gray-200 */
+  --footer-hover: #757575;      /* Sky-400 */
+  
+}
+
+.copyright-footer {
+  background-color: var(--footer-bg);
+  color: var(--footer-text);
+  padding: 1.2rem 2rem;
+  text-align: center;
+  font-size: 0.85rem;
+  letter-spacing: 0.6px;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 10;
+  margin-top: 12px;
+}
+
+
+.copyright-footer p {
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.copyright-footer p:hover {
+  color: var(--footer-hover);
+  cursor: default;
+}
+
         .navbar-brand {
             font-weight: 700;
             font-size: 1.8rem;
@@ -1226,6 +1257,9 @@ font-size: 13px;
                     </div>
                 </div>
             </div>
+            <footer class="copyright-footer">
+                    <p>&copy; 2025 StreakWise by Himanshu. All rights reserved.</p>
+                </footer>
         </section>
     </div>
 
