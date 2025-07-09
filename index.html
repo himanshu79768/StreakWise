@@ -13,33 +13,95 @@
     <link rel="manifest" href="manifest.json">
     <style>
         :root {
-            --primary-color: #4361ee;
-            --secondary-color: #3f37c9;
-            --accent-color: #4cc9f0;
-            --light-color: #f8f9fa;
-            --dark-color: #212529;
-            --success-color: #4bb543;
-            --warning-color: #f8961e;
-            --danger-color: #f94144;
-            --card-bg-light: #ffffff;
-            --card-bg-dark: #2d3748;
-            --body-bg-light: #f5f7fa;
-            --body-bg-dark: #1a202c;
-            --revision-color: #9d4edd;
-            --revision-secondary: #7b2cbf;
-        }
+  /* Official iOS Color Palette */
+  --ios-blue: #007AFF;
+  --ios-teal: #5AC8FA;
+  --ios-green: #34C759;
+  --ios-indigo: #5856D6;
+  --ios-orange: #FF9500;
+  --ios-red: #FF3B30;
+  --ios-pink: #FF2D55;
+  --ios-purple: #AF52DE;
+  
+  /* iOS System Backgrounds */
+  --ios-system-background: #FFFFFF;
+  --ios-secondary-background: #F2F2F7;
+  --ios-tertiary-background: #E5E5EA;
+  --ios-grouped-background: #F2F2F7;
+  
+  /* iOS Text Colors */
+  --ios-label: #000000;
+  --ios-secondary-label: #3C3C4399;
+  --ios-tertiary-label: #3C3C434D;
+  --ios-bold-label: #000000;
+  
+  /* Dark Mode Colors */
+  --ios-dark-system-background: #000000;
+  --ios-dark-secondary-background: #1C1C1E;
+  --ios-dark-tertiary-background: #2C2C2E;
+  --ios-dark-grouped-background: #121212;
+  --ios-dark-label: #FFFFFF;
+  --ios-dark-secondary-label: #EBEBF599;
+  --ios-dark-tertiary-label: #EBEBF54D;
+  --ios-dark-bold-label: #FFFFFF;
+  
+  /* Design Tokens */
+  --ios-corner-radius: 14px;
+  --ios-corner-radius-medium: 10px;
+  --ios-corner-radius-large: 18px;
+  --ios-spacing: 16px;
+  --ios-spacing-large: 20px;
+  --ios-spacing-extra-large: 24px;
+  --ios-animation-timing: cubic-bezier(0.28, 0.55, 0.385, 1);
+  
+  /* Your Custom Colors Mapped to iOS */
+  --primary-color: var(--ios-indigo);
+  --secondary-color: #4846B0;
+  --accent-color: var(--ios-teal);
+  --light-color: var(--ios-label);
+  --dark-color: var(--ios-dark-label);
+  --success-color: var(--ios-green);
+  --warning-color: var(--ios-orange);
+  --danger-color: var(--ios-red);
+  --card-bg-light: var(--ios-system-background);
+  --card-bg-dark: var(--ios-dark-secondary-background);
+  --body-bg-light: var(--ios-grouped-background);
+  --body-bg-dark: var(--ios-dark-grouped-background);
+  --revision-color: var(--ios-purple);
+  --revision-secondary: #7b2cbf;
+}
 
-        body {
-            font-family: 'Poppins', sans-serif;
-            background-color: var(--body-bg-light);
-            color: var(--dark-color);
-            transition: all 0.3s ease;
-        }
+/* Dark Mode Overrides */
+body.dark-mode {
+  --ios-system-background: var(--ios-dark-system-background);
+  --ios-secondary-background: var(--ios-dark-secondary-background);
+  --ios-tertiary-background: var(--ios-dark-tertiary-background);
+  --ios-grouped-background: var(--ios-dark-grouped-background);
+  --ios-label: var(--ios-dark-label);
+  --ios-secondary-label: var(--ios-dark-secondary-label);
+  --ios-tertiary-label: var(--ios-dark-tertiary-label);
+  --ios-bold-label: var(--ios-dark-bold-label);
+}
+
+
+       body {
+  font-family: -apple-system, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', sans-serif;
+  background-color: var(--ios-grouped-background);
+  color: var(--ios-label);
+  line-height: 1.47;
+  -webkit-font-smoothing: antialiased;
+  font-size: 17px;
+  padding-bottom: 80px;
+  margin: 0;
+}
 
         body.dark-mode {
             background-color: var(--body-bg-dark);
             color: var(--light-color);
         }
+
+        /* iOS Navigation Bar */
+
 
         .app-container {
             max-width: 1200px;
